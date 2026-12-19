@@ -1,45 +1,62 @@
-# 👋 Hi, I'm Kydo Solis
+# Hi, I'm Kydo Solis 👋
 
-**Senior Full Stack Engineer | Tech Lead | Problem Solver**
+**Senior full-stack & systems engineer · 13+ years shipping production software · fully remote**
 
-[![LinkedIn: kydosolis](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin&link=https://www.linkedin.com/in/kydosolis/)](https://www.linkedin.com/in/kydosolis/)
+I build web products, mobile apps, AI automation, backends and connected-device software for founders and businesses, end to end.
 
----
+### 🌐 Portfolio and walkthroughs: **[kydevo.vercel.app](https://kydevo.vercel.app)**
 
-## 🚀 About Me
-
-With over a decade of professional experience in software engineering, I specialize in building robust, scalable solutions across web, mobile, and embedded platforms. I thrive in collaborative, multicultural environments and enjoy turning complex challenges into elegant, efficient systems.
-
-- 💻 Full Stack Development (Web, Mobile, Embedded, IoT)
-- 👨‍💻 Tech Leadership & Project Management
-- 🌍 Remote & International Team Collaboration
-- 🧩 Problem-solving across industries and technologies
+[![Portfolio](https://img.shields.io/badge/Portfolio-kydevo.vercel.app-111?style=flat-square&logo=vercel)](https://kydevo.vercel.app) [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/kydosolis/)
 
 ---
 
-## 🛠️ Tech Stack
+## What I build
+- Web products and MVPs (Next.js, React, TypeScript)
+- iOS and Android apps (.NET MAUI, Flutter, React Native), including health data and Bluetooth
+- AI and automation (OpenAI, Gemini, LangChain, email triage, data between tools)
+- Backends and APIs (Python/FastAPI/Django, Node.js, .NET)
+- Websites and shops (Next.js, WordPress/WooCommerce)
+- IoT and embedded: firmware, sensors and companion apps (Raspberry Pi, Arduino, ARM Cortex-M, RTOS, BLE)
 
-- **Languages:** JavaScript, TypeScript, Python, Java, C#, C/C++, PHP, SQL, Bash, and more
-- **Frameworks:** Node.js, React, Angular, Vue, .NET, Django, FastAPI, Laravel
-- **Cloud/DevOps:** AWS, Azure, CI/CD, Docker, Jenkins
-- **Mobile:** .NET MAUI, Flutter, Native Android/iOS
-- **Other:** Embedded systems, IoT, Web scraping, System admin
+## Selected work
+- **[FitRewards](https://kydevo.vercel.app/work/fitrewards)**: fitness rewards platform, live in NZ and AU, 30+ reward partners including Reebok, HelloFresh and New Balance
+- **[Virbac Japan](https://kydevo.vercel.app/work/virbac)**: WooCommerce store with subscriptions and vet-clinic integrations
+- **[BreatheFree](https://habit.breathefree.shop)**: quit-smoking companion PWA
+- **[AI triage pipeline](https://kydevo.vercel.app/work/ai-triage)**: incoming email classified, drafted and logged, with human review when needed
 
----
+## 🛠️ Tech stack
+- **Languages:** JavaScript, TypeScript, Python, Java, C#, C/C++, PHP, SQL, Bash
+- **Frameworks:** Node.js, React, Next.js, Angular, Vue, .NET, Django, FastAPI, Laravel
+- **Cloud/DevOps:** AWS, Azure, Docker, CI/CD, Jenkins
+- **Mobile:** .NET MAUI, Flutter, React Native, native Android/iOS
 
-## 🌱 Continuous Learner
+## 🤝 Work with me
+Free first call, scope and price in writing, working software shown often, and you own the code. Fully remote, working with clients worldwide.
 
-I'm always exploring new technologies, best practices, and ways to deliver value. Whether it's leading a team, architecting a solution, or mentoring others, I bring energy and curiosity to every project.
+**[kydevo.vercel.app](https://kydevo.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/kydosolis/) · kdvsolis@gmail.com
 
----
 
-## 📫 Let's Connect!
 
-- [LinkedIn](https://www.linkedin.com/in/kydosolis/)
-- GitHub: [kdvsolis](https://github.com/kdvsolis)
 
----
 
-> “Always learning. Always building. Always collaborating.”
 
-*For a detailed work history, feel free to browse my [LinkedIn](https://www.linkedin.com/in/kydosolis/).*
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
